@@ -1,5 +1,5 @@
-Flight Planning Checklist (Ted Yin v0.5)
-----------------------------------------
+Flight Planning Flow (Ted Yin v0.6)
+-----------------------------------
 
 .. role:: red
    :class: red
@@ -7,50 +7,45 @@ Flight Planning Checklist (Ted Yin v0.5)
 Airports
 ========
 
-- ATIS/Tower/Ground Frequencies
 - Runways and Pattern
 
-  - Rwy Length
-  - Multiple Rwys?
-  - TPA & Directions
-- Descent and Approach Plan
+  - Rwy Length & Elevation
+  - Rwy & Taxiway layout
+  - TPA & Direction
+  - Read through A/FD
+- Approach/Departure Plan
 
-  - Slow Down (engine cooling)
-  - Reach TPA in time with stable rate
-  - Terrain Hazards
-- Taxiways and FBO (Refueling)
-- Obstructions/Mountains
-- Emergency Landing during T/O
-- Airport Guide (check website)
+  - Terrain
+  - Obstructions at Day/Night
+  - Climb Performance
+
+- Emergency Landing Spot during T/O
+- T/O & LDG distance to clear obstacles
+- ATIS/Tower/Ground/Clearance Delivery
+- Airport Guide/Noise Abatement (if any)
+- FBO (Fuel/Ramp Fee)
 
 Route
 =====
 
 - Cruising Altitude
 
-  - Westerly vs. Easterly (even/odd kft)
+  - VFR rules (CFR 91.159)
   - Glide Range
-  - Terrain Separation (e.g. 2000+)
-  - Cloud Clearance (Detour?)
-  - Climb Performance & Oxygen
+  - Terrain/Obstruction Separation
+  - Detour Options
 
-- Obstructions
-- Flat Land vs. Mountains
-
-  - Highway is a good start
 - SUA/TFR
-- Fuel Reserve & Diversions
+- Closer to Airport/Highway/Road
+- Fuel Reserve & Alternates
+- Oxygen
 
 Aircraft
 ========
 
-- Fuel
-- Weight and Balance
-
-  - MTOW
-  - CG before/after the flight
-
-- T/O & LDG distance to clear obstacles
+- Any known squawks?
+- Fuel & Oil
+- Weight & Balance
 
 Weather
 =======
@@ -72,6 +67,7 @@ Weather
     - IMC
     - Convective Weather
     - Known Icing Conditions
+    - Turbulence
 
 - Global Picture
 
@@ -82,16 +78,17 @@ Weather
 
   - AWC https://aviationweather.gov/
   - Windy https://www.windy.com/
+  - Leidos https://www.1800wxbrief.com/Website/weatherGraphics
   - COD https://weather.cod.edu/satrad/
 
 Before Go
 =========
 
-- This Sheet
-- Leidos (1800wx) Briefing
+- Foreflight or Leidos (1800wx) Briefing
 - PPL & Med & Driver's License
 - Flight Bag
-- Garmin inReach Beacon
-- iPad: foreflight pack up
-- Water & Energey Bars
+
+  - EFB and backups
+  - Garmin inReach Beacon (if needed)
+  - Water & Energey Bars
 - "IMSAFE" & "PAVE"

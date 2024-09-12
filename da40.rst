@@ -1,4 +1,4 @@
-DA40-180 (Ted Yin v1.2)
+DA40-180 (Ted Yin v1.3)
 -----------------------
 
 Ground Operations
@@ -28,11 +28,9 @@ Ground Operations
 Initial
 =======
 - Papers - A.R.O.W.
-- Fire Extinguisher - check
+- Hobbs Time - note
 - Mags. - key out
-- Electrical - off
-- Avionics - off
-- Essential Bus - off
+- Electrical Equipments - off
 - Mixture - idle cutoff
 - Prop - high RPM
 - Throttle - idle
@@ -42,7 +40,7 @@ Initial
 - Fuel - note
 - Master - off
 - Controls - free & correct
-- Hobbs Time - note
+- Fire Extinguisher - check
 
 Walkaround
 ==========
@@ -79,6 +77,7 @@ Pre-Start
 - Rudder Pedals - adjust
 - G1000 DB Date - check
 - Fuel Selector - least
+- Fuel Totalizer - check
 
 Start
 =====
@@ -108,14 +107,13 @@ Start
 
 Pre-Taxi
 ========
-- Flaps - UP, then T/O
-- Lights - as required
 - Avionics - on/set
-- Fuel Totalizer - enter
-- ATIS - PFD/backup/(AP)
-- Radio - test
+- Lights - as required
+- Flaps - UP, then T/O
+- ATIS/Radio - check
+- Altimeters - set (all)
 - Transponder - check
-- Check - AI/HSI(MC)/TC
+- AI/HSI(MC)/TC - check
 - Clearance - obtain
 - Brakes - release/test
 
@@ -132,8 +130,7 @@ Run-Up
   - GPS/System/Ann. - check
   - AP - MET/HDG
   - Heading/Altitude - set
-  - Com/Nav/FPL - set
-  - MFD Range/Track Up - set
+  - Com/Nav/FPL/MFD - set
   - Instruments - scan
   - Lights - as required
 
@@ -166,6 +163,7 @@ Run-Up
 
 Shutdown
 ========
+- Transponder - 1200
 - ELT - check (121.5)
 - Avionics - off
 - Electrical - off
