@@ -1,4 +1,4 @@
-Flight Planning Flow (Ted Yin v0.6)
+Flight Planning Flow (Ted Yin v1.1)
 -----------------------------------
 
 .. role:: red
@@ -7,88 +7,90 @@ Flight Planning Flow (Ted Yin v0.6)
 Airports
 ========
 
-- Runways and Pattern
+- (N)OTAMs (D and FDC)
+- (W)eather
+- (K)nown ATC Delays
+- (R)wy Info (Traffic Patterns)
 
-  - Rwy Length & Elevation
-  - Rwy & Taxiway layout
-  - TPA & Direction
-  - Read through A/FD
-- Approach/Departure Plan
+  - Chart Supplement
+  - Taxiway Structure
+  - Parking, TSA zone
+- (A)lternates (IFR)
+- Departure Planning
 
-  - Terrain
-  - Obstructions at Day/Night
-  - Climb Performance
+  - VFR: Terrain/Obstructions
+  - IFR: ODP/SID/Radar
+- Noise Abatement (if any)
+- Arrival & Approach Planning
 
-- Emergency Landing Spot during T/O
-- T/O & LDG distance to clear obstacles
-- ATIS/Tower/Ground/Clearance Delivery
-- Airport Guide/Noise Abatement (if any)
-- FBO (Fuel/Ramp Fee)
-
-Route
-=====
-
-- Cruising Altitude
-
-  - VFR rules (CFR 91.159)
-  - Glide Range
-  - Terrain/Obstruction Separation
-  - Detour Options
-
-- SUA/TFR
-- Closer to Airport/Highway/Road
-- Fuel Reserve & Alternates
-- Oxygen
+  - Weather Reporting Capabilities
+  - Expected/Preferred/Backup Approach
+  - After Going Missed?
+- Refueling (if needed)
 
 Aircraft
 ========
 
-- Any known squawks?
-- Fuel & Oil
+- (F)uel & Oil
+  - Dest-Alternate-Reserve
+  - Delay/Holding
+- (T)akeoff/Landing Performance
+
+  - Density Altitude
+  - Distance to clear obstacles
+  - Climb to enroute (non-std fpnm?)
+  - Emergency landing spot during T/O
+- Known squawks?
 - Weight & Balance
 
-Weather
-=======
+Route
+=====
 
-- Airports
-
-  - Ceiling
-  - Visibility
-  - Wind (crosswind, gusts)
-  - Density Altitude
-
-- En Route
+- Weather
 
   - Cloud Base & Coverage
   - Wind Aloft
-  - Icing (freezing point, day/night?)
-  - AIRMET & SIGMETs
-
-    - IMC
-    - Convective Weather
-    - Known Icing Conditions
-    - Turbulence
-
-- Global Picture
-
+  - AIRMET/SIGMET/Conv SIGMET/SigWx
+  - Icing & Freezing Level
   - Fronts
-  - Satellite Image (trend of moisture)
 
-- Resources
+    - Satellite Image (trend of moisture)
 
-  - AWC https://aviationweather.gov/
-  - Windy https://www.windy.com/
-  - Leidos https://www.1800wxbrief.com/Website/weatherGraphics
-  - COD https://weather.cod.edu/satrad/
+- IFR:
+  - Preferred/Recently Cleared Route
+  - Nav/Com Coverage
+
+- Altitude
+
+  - Glide Range
+  - Obstacle clearance
+  - Detour Options
+  - Oxygen (if needed)
+
+- TFR/SUA
+- Closer to Airport/Highway/Road
 
 Before Go
 =========
 
-- Foreflight or Leidos (1800wx) Briefing
+- ForeFlight or Leidos (1800wx) Briefing
+- IFR: File the ICAO Flight Plan
 - PPL & Med & Driver's License
 - Flight Bag
 
   - EFB and backups
-  - Garmin inReach Beacon (if needed)
-  - Water & Energey Bars
-- "IMSAFE" & "PAVE"
+  - Water & Energy Bars
+- "PAVE" & "IMSAFE"
+
+Resources
+=========
+
+- AWC https://aviationweather.gov/
+- Windy https://www.windy.com/
+- FAA Cams https://weathercams.faa.gov/
+- Cameras https://ops.alertcalifornia.org/cameras
+- Leidos https://www.1800wxbrief.com/Website/weatherGraphics
+- COD https://weather.cod.edu/satrad/
+- DA40 https://da40.tedyin.com/
+- Charts https://chart.tedyin.com/
+- Navlog https://navlog.tedyin.com/

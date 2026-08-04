@@ -141,7 +141,6 @@ Run-Up
   - Throttle - 2000 RPM
   - Cycle Prop x3 - -250~500
   - Mags. L/R - -175, +/-50
-  - Alternate Air - check
   - Indicators - check
   - (Standby Alternator)
 
@@ -263,24 +262,29 @@ Takeoff
   - Lights - as required
 
 .. raw:: latex
-    
+
    \tcbset{colframe=gruvboxaqua!80,colback=gruvboxaqua!80}
 
 Climb
 =====
-- T/O: Vy - 67-54 KIAS
-- Cruise - 76-60 KIAS
-
-  - Flaps - UP
-
+- T/O: Vx - 67 KIAS
 - :mixture:`Mixture` - rich
 
   - >5000 hold const. EGT
+  - High DA: best power
 - :prop:`Prop` - as required
 - :throttle:`Throttle` - full
 - Engine Inst. - green
 - Trim - as required
 - High Altitude - :pump:`pump` on
+
+- Reaching Safe Altitude
+
+  - Pitch for 76-60 KIAS
+  - Flaps - UP
+  - :prop:`Prop` - 2400 RPM
+  - :pump:`Pump` - off
+  - Lights - as required
 
 Cruise
 ======
