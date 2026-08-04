@@ -1,1 +1,11 @@
-\documentclass[letterpaper]{article}\usepackage[final]{pdfpages} \begin{document} \includepdf[pages=-,nup=1x2,landscape,booklet=true]{all.pdf} \end{document}
+\documentclass{article}
+\usepackage[paperwidth=11in,paperheight=8.5in,margin=0in]{geometry}
+\usepackage{graphicx}
+\pdfcatalog{/ViewerPreferences << /Duplex /DuplexFlipLongEdge >>}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\clipblank}{\makebox[5.5in][l]{\rule{0pt}{8.5in}}}
+\begin{document}
+\noindent\hbox to \paperwidth{\includegraphics[page=3]{all.pdf}\includegraphics[page=1]{all.pdf}}\newpage
+\noindent\hbox to \paperwidth{\raisebox{8.5in}[8.5in][0pt]{\includegraphics[page=4,angle=180]{all.pdf}}\raisebox{8.5in}[8.5in][0pt]{\includegraphics[page=2,angle=180]{all.pdf}}}\newpage
+\end{document}

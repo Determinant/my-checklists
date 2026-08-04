@@ -4,18 +4,21 @@ Flight Planning Flow (Ted Yin v1.1)
 .. role:: red
    :class: red
 
+.. role:: imp
+   :class: important
+
 Airports
 ========
 
-- (N)OTAMs (D and FDC)
-- (W)eather
-- (K)nown ATC Delays
-- (R)wy Info (Traffic Patterns)
+- :imp:`N` OTAMs (D and FDC)
+- :imp:`W` eather
+- :imp:`K` nown ATC Delays
+- :imp:`R` wy Info (Traffic Patterns)
 
   - Chart Supplement
   - Taxiway Structure
   - Parking, TSA zone
-- (A)lternates (IFR)
+- :imp:`A` lternates (IFR)
 - Departure Planning
 
   - VFR: Terrain/Obstructions
@@ -31,14 +34,15 @@ Airports
 Aircraft
 ========
 
-- (F)uel & Oil
+- :imp:`F` uel & Oil
+
   - Dest-Alternate-Reserve
   - Delay/Holding
-- (T)akeoff/Landing Performance
+- :imp:`T` akeoff/Landing Performance
 
   - Density Altitude
   - Distance to clear obstacles
-  - Climb to enroute (non-std fpnm?)
+  - Climb to en route (non-std fpnm?)
   - Emergency landing spot during T/O
 - Known squawks?
 - Weight & Balance
@@ -74,13 +78,13 @@ Before Go
 =========
 
 - ForeFlight or Leidos (1800wx) Briefing
+- "PAVE" & "IMSAFE" & Personal Minimums
 - IFR: File the ICAO Flight Plan
 - PPL & Med & Driver's License
 - Flight Bag
 
   - EFB and backups
   - Water & Energy Bars
-- "PAVE" & "IMSAFE"
 
 Resources
 =========

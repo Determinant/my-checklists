@@ -30,7 +30,7 @@ Initial
 - Papers - A.R.O.W.
 - Hobbs Time - note
 - Mags. - key out
-- Electrical Equipments - off
+- Electrical Equip. - off
 - Mixture - idle cutoff
 - Prop - high RPM
 - Throttle - idle
@@ -111,32 +111,33 @@ Pre-Taxi
 - Lights - as required
 - Flaps - UP, then T/O
 - ATIS/Radio - check
-- Altimeters - set (all)
-- Transponder - check
+- Altimeters - +/- 75ft
 - AI/HSI(MC)/TC - check
+- Transponder - check
 - Clearance - obtain
 - Brakes - release/test
 
 Run-Up
 ======
-- Brake - set
-- Seat Belts - check
-- Canopy/Door - lock
-- Door Warning - off
-- Flight Controls - check
+- Brakes - set
 - Instruments
 
   - Alternate Static - check
   - GPS/System/Ann. - check
-  - AP - MET/HDG
+  - AP - HDG/Disco/Trim
   - Heading/Altitude - set
   - Com/Nav/FPL/MFD - set
   - Instruments - scan
   - Lights - as required
-
+- Seat Belts - check
+- Canopy/Door - lock
+- Door Warning - off
+- Flight Controls - check
 - Engine
 
-  - Fuel Selector - fullest
+  - Fuel Selector - other/fullest
+
+    - (Each Tank - 1 min, 1500)
   - Mixture - rich
   - Throttle - 2000 RPM
   - Cycle Prop x3 - -250~500
@@ -151,10 +152,35 @@ Run-Up
     - Master (Alt.) - on
     - STBYALT ON - dark
     - Elect. Load - normal
-  - Throttle - idle
+  - Throttle - idle check
   - Throttle - 1000 RPM
   - Mixture - lean
-  - Each Tank - 1 min, 1500
+
+Pre-Takeoff
+===========
+- Abort Plan/Lost Comm.
+- Canopy/Door - lock
+- Trim - T/O
+- Fuel Selector - fullest
+- Flaps - T/O
+- :mixture:`Mixture` - rich
+- :prop:`Prop` - high RPM
+- Pitot Heat - as required
+- (Air Conditioner - off)
+- Review Airspeeds
+- Time - note/start
+
+Takeoff
+=======
+- "Lights, Camera, Action"
+
+  - Lights - all on
+  - Transponder - check set
+  - :pump:`Electric Pump` - on
+  - :mixture:`Mixture`/:prop:`Prop`/:throttle:`Throttle`
+- Engine Ind. - green
+- Vr - 59, then - 67-60
+- Climb checklist
 
 .. raw:: latex
     
@@ -165,7 +191,7 @@ Shutdown
 - Transponder - 1200
 - ELT - check (121.5)
 - Avionics - off
-- Electrical - off
+- Electrical Equip. - off
 
   - ACL Strobes - on
 - Throttle - 1000 RPM
@@ -223,7 +249,7 @@ Airspeeds (KIAS)
   - no - 108 @ 2535-2161
   - o/w - 94 @ <2284/2161
 
-- Bank: 30/45/60° - 58/68/83
+- Bank: 30/45/60° - >=58/68/83
 
 .. raw:: latex
 
@@ -233,40 +259,13 @@ Airspeeds (KIAS)
 In-Flight Operations
 --------------------
 
-Pre-Takeoff
-===========
-- Abort Plan/Lost Comm.
-- Canopy/Door - lock
-- Trim - T/O
-- Fuel Selector - fullest
-- Flaps - T/O
-- :mixture:`Mixture` - rich
-- :prop:`Prop` - high RPM
-- Pitot Heat - as required
-- (Air Conditioner - off)
-- Review Airspeeds
-- Time - note/start
-
-Takeoff
-=======
-- "Lights, Camera, Action"
-
-  - :pump:`Electric Pump` - on
-  - Mixture/Prop/Throttle
-- Engine Inst. - green
-- Vr - 59, then - 67-60
-- Safe Altitude
-
-  - :prop:`Prop` - as required
-  - :pump:`Pump` - off
-  - Lights - as required
-
 .. raw:: latex
 
    \tcbset{colframe=gruvboxaqua!80,colback=gruvboxaqua!80}
 
 Climb
 =====
+- Flaps - T/O
 - T/O: Vx - 67 KIAS
 - :mixture:`Mixture` - rich
 
@@ -308,7 +307,7 @@ Cruise
 
 Descent
 =======
-- :mixture:`Mixture` - richen slowly
+- :mixture:`Mixture` - slowly adjust for altitude
 - :throttle:`Throttle` - as required
 - :prop:`Prop` - 1800-2400 RPM
 - High Altitude - :pump:`pump` on
@@ -322,7 +321,7 @@ Descent
 
 Pre-Landing
 ===========
-- ATIS/Rwys/Approach Plan
+- Approach Briefing/ATIS/Tower (CTAF)
 - "CCGUMPSF"
 
   - :imp:`G` Fuel Selector
@@ -344,28 +343,48 @@ Go Around
 - :throttle:`Throttle` - full
 - Vy - 67-54 KIAS
 - Flaps - T/O
-- Safe Altitude
-
-  - :prop:`Prop` - as required
-  - :pump:`Pump` - off
-  - Lights - as required
-  - Cruise Climb
+- Climb checklist
 
 Post-Landing
 ============
 - :throttle:`Throttle` - 1000 RPM
-- :mixture:`Mixture` - lean
-- Flaps - UP
 - :pump:`Electric Pump` - off
+- :mixture:`Mixture` - lean
 - Pitot Heat - off
+- Flaps - UP
 - Trim - T/O
 - Lights - as required
 - Transponder - as required
 - Clearance - obtain
 
 .. raw:: latex
-    
+
    \tcbset{colframe=gruvboxred,colback=gruvboxred}
+
+Low Voltage
+===========
+- On the Ground
+
+  - :throttle:`Throttle` - 1200 RPM
+  - Electrical Equip. - off
+  - Ammeter - check
+
+    - Still persist - terminate flight
+
+- In Flight
+
+  - Circuit Brkrs. - check
+  - Electrical Equip. - Essential Bus
+  - Ammeter - check
+  - Voltmeter - check
+  - Battery - 30min
+  - Emergency Bat. - 1.5hr
+
+Incorrect Airspeed/Altitude
+===========================
+- Alternate Static - open
+- Pitot Heat - on
+- Emergency Windows - close
 
 CO Contamination
 ================
@@ -373,15 +392,15 @@ CO Contamination
 - Cabin Heat - off
 - Ventilation - open
 - Emergency Windows - open
-- Canopy - open (partially, :imp:`DO NOT unlock rear door` during flight)
+- Front Canopy - open
 
 Engine Failure
 ==============
 - Short Flow
 
-  1. Fuel Selector - fullest
-  2. :mixture:`Mixture` - full/check
-  3. :pump:`Pump` - on
+  1. :mixture:`Mixture` - full/check
+  2. :pump:`Pump` - on
+  3. Fuel Selector - fullest
   4. Alternate Air - on
   5. Mags. - check all
 - :imp:`Glide and Trim`
@@ -404,7 +423,7 @@ Engine Failure
 - :imp:`Stationary Restart`
 
   - Airspeed - 80 KIAS
-  - Electrical - off
+  - Electrical Equip. - off
   - Avionics - off
   - Master - on
   - Mags. - :imp:`start`

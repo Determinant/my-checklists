@@ -11,9 +11,18 @@
 \usepackage{courier}
 
 %%% User specified packages and stylesheets
-\input{clipboard-v2.tex}
+\input{clipboard-v3.tex}
 
 %%% Fallback definitions for Docutils-specific commands
+
+% custom inline roles: \DUrole{#1}{#2} tries \DUrole#1{#2}
+\providecommand*{\DUrole}[2]{%
+  \ifcsname DUrole#1\endcsname%
+    \csname DUrole#1\endcsname{#2}%
+  \else%
+    #2%
+  \fi%
+}
 
 % hyperlinks:
 \ifdefined\hypersetup
@@ -39,13 +48,13 @@
 }
 
 \begin{itemize}
-\item (N)OTAMs (D and FDC)
+\item \DUrole{important}{N} OTAMs (D and FDC)
 
-\item (W)eather
+\item \DUrole{important}{W} eather
 
-\item (K)nown ATC Delays
+\item \DUrole{important}{K} nown ATC Delays
 
-\item (R)wy Info (Traffic Patterns)
+\item \DUrole{important}{R} wy Info (Traffic Patterns)
 
 \begin{itemize}
 \item Chart Supplement
@@ -55,7 +64,7 @@
 \item Parking, TSA zone
 \end{itemize}
 
-\item (A)lternates (IFR)
+\item \DUrole{important}{A} lternates (IFR)
 
 \item Departure Planning
 
@@ -86,18 +95,22 @@
 }
 
 \begin{itemize}
-\item (F)uel \& Oil
-- Dest-Alternate-Reserve
-- Delay/Holding
+\item \DUrole{important}{F} uel \& Oil
 
-\item (T)akeoff/Landing Performance
+\begin{itemize}
+\item Dest-Alternate-Reserve
+
+\item Delay/Holding
+\end{itemize}
+
+\item \DUrole{important}{T} akeoff/Landing Performance
 
 \begin{itemize}
 \item Density Altitude
 
 \item Distance to clear obstacles
 
-\item Climb to enroute (non-std fpnm?)
+\item Climb to en route (non-std fpnm?)
 
 \item Emergency landing spot during T/O
 \end{itemize}
@@ -160,6 +173,8 @@
 \begin{itemize}
 \item ForeFlight or Leidos (1800wx) Briefing
 
+\item \textquotedbl{}PAVE\textquotedbl{} \& \textquotedbl{}IMSAFE\textquotedbl{} \& Personal Minimums
+
 \item IFR: File the ICAO Flight Plan
 
 \item PPL \& Med \& Driver's License
@@ -171,8 +186,6 @@
 
 \item Water \& Energy Bars
 \end{itemize}
-
-\item \textquotedbl{}PAVE\textquotedbl{} \& \textquotedbl{}IMSAFE\textquotedbl{}
 \end{itemize}
 
 
