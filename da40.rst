@@ -310,10 +310,9 @@ Cruise
 - High Altitude - :pump:`pump` on
 - Flow Check (:everysymbol:`15 min`)
 
-  - Trim, Switch Tanks
-  - Mixture/Prop/Throttle
-  - Flaps, Engine Inst.
-  - Pump, Mag., Master
+  - Tanks/Mixture/Prop/Throttle
+  - Engine Inst./Flaps/Pump
+  - Mag., Master
 - CHT - 150-400°F
 - Oil - 165-220°F
 
@@ -326,14 +325,11 @@ Approach Briefing
 
   - Angled?/Fixes/Tricky Legs
   - Visualize Miss/Cirling (NAs)
-- Profile View
-
-  - Tricky slopes
-  - PT ALT
+- Profile - Tricky Slopes/PT
 - Miss Proc
 
-  - Final ALT/Fix & Hold Entry
-- Minimums - Preferred/Backup
+  - Final ALT/Holding Fix & Entry
+- Minimums - Chosen/Fallback?
 - :imp:`S` rc/:imp:`T` une/:imp:`I` d/:imp:`C` RS/chec\ :imp:`K` AP
 
 Descent
