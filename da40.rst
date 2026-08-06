@@ -319,13 +319,17 @@ Cruise
 
 Approach Briefing
 =================
-- Main Navaid/CRS/Rwy Length/TDZE
-- Notes
 - ATIS/COM - set
+- Main Navaid/CRS/Rwy Length/TDZE
+- Notes/(FDC) NOTAM
 - Plan View
 
   - Angled?/Fixes/Tricky Legs
   - Visualize Miss/Cirling (NAs)
+- Profile View
+
+  - Tricky slopes
+  - PT ALT
 - Miss Proc
 
   - Final ALT/Fix & Hold Entry
@@ -334,6 +338,7 @@ Approach Briefing
 
 Descent
 =======
+- Altimeters - final check
 - :mixture:`Mixture` - slowly for altitude
 - :throttle:`Throttle` - as required
 - :prop:`Prop` - 1800-2400 RPM
