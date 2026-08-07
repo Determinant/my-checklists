@@ -328,7 +328,7 @@ Approach Briefing
 - Profile - Tricky Slopes/PT
 - Miss Proc
 
-  - Final ALT/Holding Fix & Entry
+  - Ident./Turn/Alt./Holding Entry
 - Minimums - Chosen/Fallback?
 - :imp:`S` rc/:imp:`T` une/:imp:`I` d/:imp:`C` RS/chec\ :imp:`K` AP
 
@@ -344,7 +344,7 @@ Descent
   - <= 50°F(22.8°C)/min.
 
 .. raw:: latex
-    
+
    \tcbset{colframe=gruvboxorange!80,colback=gruvboxorange!80}
 
 Pre-Landing
@@ -379,25 +379,6 @@ Go Around
 
    \tcbset{colframe=gruvboxred,colback=gruvboxred}
 
-Low Voltage
-===========
-- On the Ground
-
-  - :throttle:`Throttle` - 1200 RPM
-  - Electrical Equip. - off
-  - Ammeter - check
-
-    - Still persist - terminate flight
-
-- In the Air
-
-  - Circuit Brkrs. - check
-  - Electrical Equip. - Essential Bus
-  - Ammeter - check
-  - Voltmeter - check
-  - Battery - 30min
-  - Emergency Bat. - 1.5hr
-
 Incorrect Airspeed/Altitude
 ===========================
 - Alternate Static - open
@@ -422,6 +403,25 @@ CO Contamination
 - Ventilation - open
 - Emergency Windows - open
 - Front Canopy - open
+
+Alternator Failure
+==================
+- On the Ground
+
+  - :throttle:`Throttle` - 1200 RPM
+  - Electrical Equip. - off
+  - Ammeter - check
+
+    - Still persist - terminate flight
+
+- In the Air
+
+  - Circuit Brkrs. - check
+  - Essential Bus - on
+  - Voltmeter - check regularly
+  - Ammeter - check
+  - Battery - 30min
+  - Emergency Bat. - 1.5hr
 
 Engine Failure
 ==============
