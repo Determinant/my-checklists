@@ -318,19 +318,20 @@ Cruise
 
 Approach Briefing
 =================
-- ATIS/COM - set
-- Main Navaid/CRS/Rwy Length/TDZE
-- Notes/(FDC) NOTAM
-- Plan View
+- Runway Length - check
+- :imp:`S` rc/:imp:`T` une/:imp:`I` d/:imp:`C` RS/AP chec\ :imp:`K`
+- Plan View & Profile
 
-  - Angled?/Fixes/Tricky Legs
-  - Visualize Miss/Cirling (NAs)
-- Profile - Tricky Slopes/PT
-- Miss Proc
+  - Plan for Each Leg
 
-  - Ident./Turn/Alt./Holding Entry
-- Minimums - Chosen/Fallback?
-- :imp:`S` rc/:imp:`T` une/:imp:`I` d/:imp:`C` RS/chec\ :imp:`K` AP
+    - Ident. Fixes
+    - PT/Offset/Slope/Short & 5Ts
+  - MAP/Init. Alt/Turn/Final Alt./Holding Entry
+
+- Minimums & TDZE - review & set
+
+  - Notes/(FDC) NOTAM/ATIS
+  - Circling Plan & "NA"s
 
 Descent
 =======
