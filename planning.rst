@@ -1,4 +1,4 @@
-Flight Planning Flow (Ted Yin v1.1)
+Flight Planning Flow (Ted Yin v1.2)
 -----------------------------------
 
 .. role:: red
@@ -36,7 +36,7 @@ Aircraft
 
 - :imp:`F` uel & Oil
 
-  - Dest-Alternate-Reserve
+  - Dest.-Alternate-Reserve
   - Delay/Holding
 - :imp:`T` akeoff/Landing Performance
 
@@ -44,7 +44,7 @@ Aircraft
   - Distance to clear obstacles
   - Climb to en route (non-std fpnm?)
   - Emergency landing spot during T/O
-- Known squawks?
+- Known Squawks?
 - Weight & Balance
 
 Route
@@ -52,17 +52,22 @@ Route
 
 - Weather
 
+  - Surface Analysis & Progs
   - Cloud Base & Coverage
-  - Wind Aloft
-  - AIRMET/SIGMET/Conv SIGMET/SigWx
-  - Icing & Freezing Level
-  - Fronts
 
     - Satellite Image (trend of moisture)
+  - Wind & Temp Aloft (Foreflight/FB)
+  - AIRMET & SIGMET & Conv SIGMET
+  - Thunderstorms
+  - Icing: Freezing Level & SLD
 
 - IFR:
-  - Preferred/Recently Cleared Route
-  - Nav/Com Coverage
+
+  - Preferred/TEC Route
+  - Recently Cleared
+  - NAV(GPS)/COM Coverage
+
+    - RAIM prediction (Foreflight)
 
 - Altitude
 
@@ -77,24 +82,69 @@ Route
 Before Go
 =========
 
-- ForeFlight or Leidos (1800wx) Briefing
+- ForeFlight (or Leidos) Briefing
 - "PAVE" & "IMSAFE" & Personal Minimums
 - IFR: File the ICAO Flight Plan
-- PPL & Med & Driver's License
+- Wallet
+
+  - Driver's License
+  - Credit Card for Refueling
 - Flight Bag
 
-  - EFB and backups
+  - EFB (iPad) and Backups (Phone)
   - Water & Energy Bars
+  - Pilot & Med Cert.
+
+Personal Minimums
+=================
+
+.. raw:: latex
+
+   \begingroup
+   \setlength{\tabcolsep}{0pt}
+   \noindent\begin{tabular}{@{}p{.40\columnwidth}@{\hspace{.25em}}p{.27\columnwidth}@{\hspace{.25em}}p{.30\columnwidth}@{}}
+   \hline
+   \textbf{Operation} & \textbf{Ceiling} & \textbf{Visibility} \\
+   \hline
+   VFR day & 2,000 ft & 6 SM \\
+   VFR night & 4,000 ft & 6 SM \\
+   IFR takeoff day & 500 ft & 2 SM \\
+   IFR takeoff night & 800 ft & 3 SM \\
+   IFR approach day & IAP +500 ft & 2 SM \\
+   IFR approach night & IAP +500 ft & 3 SM \\
+   \hline
+   \end{tabular}
+   \endgroup
+
+- Max wind: 25 kt
+- Crosswind: 15 kt
+- Gust factor: 10 kt
+- Tailwind: 4 kt
+- No flying >6 months: CFI
+- Night not current
+
+  - Local pattern first with VFR night min
+  - Or: night-current CFI/safety-pilot aboard
+- IFR Proficiency in 90 days:
+
+  - >1hr actual/simulated
+  - 3 approaches (1 partial-panel)
+  - hold & missed.
+  - If lapsed: CFII/safety pilot before PIC IMC.
+  - Or: IPC every 6 months.
 
 Resources
 =========
 
-- AWC https://aviationweather.gov/
+- AWC/GFA https://aviationweather.gov/
 - Windy https://www.windy.com/
-- FAA Cams https://weathercams.faa.gov/
-- Cameras https://ops.alertcalifornia.org/cameras
 - Leidos https://www.1800wxbrief.com/Website/weatherGraphics
-- COD https://weather.cod.edu/satrad/
-- DA40 https://da40.tedyin.com/
-- Charts https://chart.tedyin.com/
+- Satellite https://weather.cod.edu/satrad/
+- Cameras
+
+  - https://weathercams.faa.gov/
+  - https://ops.alertcalifornia.org/cameras
+- Charts/FAR/AIM https://charts.tedyin.com/
+- DA40 Computer https://da40.tedyin.com/
 - Navlog https://navlog.tedyin.com/
+
