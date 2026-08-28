@@ -1,8 +1,23 @@
-C172S-G1000 (Ted v1.2)
+C172S-G1000 (Ted v1.3)
 -------------------------
+
+Ground Operations
+-----------------
 
 .. role:: red
    :class: red
+
+.. role:: imp
+   :class: important
+
+.. role:: pump
+   :class: pump
+
+.. role:: throttle
+   :class: throttle
+
+.. role:: mixture
+   :class: mixture
 
 .. role:: everysymbol
    :class: everysymbol
@@ -12,8 +27,8 @@ Initial
 - Papers - A.R.O.W.
 - Control Lock - off
 - Mags. - key out
-- Mixture - idle cutoff
-- Throttle - idle
+- :mixture:`Mixture` - idle cutoff
+- :throttle:`Throttle` - idle
 - Avionics - off
 - Fuel Shutoff - on
 - Fuel - both
@@ -37,13 +52,17 @@ Walkaround
 - Ties/Baggage Door
 - Final Walkaround
 
+.. raw:: latex
+
+   \tcbset{colframe=gruvboxaqua!80,colback=gruvboxaqua!80}
+
 Pre-Start
 =========
+- Passenger - brief
 - Doors - secure
 - Belts/Seat Track
 - Brakes - check, set
 - Circuit Brkrs. - check
-- Passenger - brief
 - Beacon - on
 - Avionics - off
 - Fuel - both
@@ -56,70 +75,76 @@ Start
 - Amps - S<0/ann on
 - Prime:
 
-  - Mixture - idle cutoff
+  - :mixture:`Mixture` - idle cutoff
   - Brakes - secure
   - Master - on
-  - Throttle - slight
-  - Aux. Pump - on
-  - Mixture - prime
+  - :throttle:`Throttle` - slight
+  - :pump:`Aux. Pump` - on
+  - :mixture:`Mixture` - prime
 
     - warm: 0-3 sec
     - cold: 3-5 sec
-  - Aux. Pump - off
-- Mixture - 3/4 rich
+  - :pump:`Aux. Pump` - off
+- :mixture:`Mixture` - 3/4 rich
 - "Prop Clear!"
 - Mags. - start
-- Throttle - 1000 RPM
+- :throttle:`Throttle` - 1000 RPM
 - Oil Pressure - 30 secs.
 - Volts/Amps - [>26] [>0]
-- Mixture - lean for taxi
+- :mixture:`Mixture` - lean for taxi
+
+.. raw:: latex
+
+   \tcbset{colframe=gruvboxorange!80,colback=gruvboxorange!80}
 
 Pre-Taxi
 ========
-- Flaps - up
-- Lights - as required
 - Avionics - on/set
+- Lights - as required
+- Flaps - up
 - GPS - DB date
 - Fuel Totalizer - enter
-- ATIS - PFD/backup/AP(?)
-- Radio - test
-- Transponder - squawk
-- Check - TC/AI/HSI<->MC
+- ATIS/Radio - check
+- Altimeters - +/- 75ft
+- AI/HSI(MC)/TC - check
+- Transponder - check
 - Clearance - obtain
-- Brakes - test
+- Brakes - release/test
 
 Run-Up
 ======
 - Brakes - set
+- Instruments
+
+  - Alternate Static - check
+  - GPS/System/Ann. - check
+  - AP - HDG/Disco/Trim
+  - Heading/Altitude - set
+  - COM/NAV/FPL/MFD - set
+  - Instruments - scan
+  - Lights - as required
 - Seat Belts - check
 - Doors/Windows - secure
 - Flight Controls - correct
-- Instruments - scan
-- Alternate Static - check
-- AP - MET/HDG
 - Trim - takeoff
-- Fuel - on/both
-- Hdg./Alt. Bugs
-- GPS/Status Bar/Ann. Test
-- MFD Range/Track Up
-- Comm/Nav/VOR/FP
-- Mixture - rich
-- Throttle - 1800 RPM
-- Mags. - 150, 50
-- Engine Inst. - check
-- Idle Check
-- Throttle - 1000 RPM
-- Mixture - lean
-- Lights - as required
-- ADSB Handheld - on
+- Engine
+
+  - Fuel - on/both
+  - :mixture:`Mixture` - rich
+  - :throttle:`Throttle` - 1800 RPM
+  - Mags. - 150, 50
+  - Engine Inst. - check
+  - Idle Check
+  - :throttle:`Throttle` - 1000 RPM
+  - :mixture:`Mixture` - lean
 
 Pre-Takeoff
 ===========
 - Abort Plan/Lost Comm.
 - Fuel - on/both
 - Flaps - 0-10°
-- Mixture - rich
-- Aux. Pump - off
+- :mixture:`Mixture` - rich
+- :pump:`Aux. Pump` - off
 - Pitot heat - as required
 - Review Airspeeds
 - Time - note/start
@@ -128,111 +153,151 @@ Takeoff
 =======
 - "Lights, Camera, Action"
 
-  - Mixture/Throttle
+  - Lights/Xpdr. - on/set
+  - :mixture:`Mixture`/:throttle:`Throttle`
 - Engine Inst. - green
 - Vr - 55 kts
 - Vx - 62 kts, Vy - 74 kts
 
-Climb / Cruise
-==============
+Post-Landing
+============
+- :throttle:`Throttle` - 1000 RPM
+- :mixture:`Mixture` - lean
+- Pitot Heat - off
+- Flaps - up
+- Trim - takeoff
+- Lights/Xpdr. - as required
+- Clearance - obtain
+
+.. raw:: latex
+
+   \tcbset{colframe=gruvboxgreen!80,colback=gruvboxgreen!80}
+
+Shutdown
+========
+- Xpdr./ELT - 1200/check 121.5
+- Avionics - off
+- Lights - off
+
+  - Beacon - on
+- :throttle:`Throttle` - 1000 RPM
+- Mags. - off then both
+- :mixture:`Mixture` - idle cutoff
+- Mags. - key out
+- Tach Time - note
+- Master - off
+- Stby. Battery - off
+
+Post-Flight
+===========
+- Flight Plan/Hobbs - close/note
+- Under Seats - check
+- Gust Lock - on
+- Fuel - switch to L/R
+- Pitot Cover/Tiedowns/Chocks - on
+- Cabin / Baggage - lock
+- Post-Flight Walkaround
+
+.. raw:: latex
+
+   \tcbset{colframe=gruvboxgreen!80,colback=gruvboxgreen!80}
+
+In-Flight Operations
+--------------------
+
+.. raw:: latex
+
+   \tcbset{colframe=gruvboxaqua!80,colback=gruvboxaqua!80}
+
+Climb
+=====
 - Cruise Climb - 75-85 kts
 
   - Flaps - up
 
-- Mixture - lean >3000'
+- :mixture:`Mixture` - lean >3000'
 
+Cruise
+======
 - Flow Check (:everysymbol:`15 min`)
 
   - Fuel, Trim
   - Flaps, Engine Inst.
-  - Mixture, Throttle
-  - Master, Mag., Pump
+  - :mixture:`Mixture`, :throttle:`Throttle`
+  - Master, Mag., :pump:`Pump`
+
+Approach Briefing
+=================
+- Runway Length - check
+- :imp:`S` rc/:imp:`T` une/:imp:`I` d/:imp:`C` RS/AP chec\ :imp:`K`
+- Plan View & Profile
+
+  - Plan for Each Leg
+
+    - Ident. Fixes
+    - PT/Offset/Slope/Short & 5Ts
+  - MAP/Init. Alt/Turn/Final Alt./Holding Entry
+
+- Minimums & TDZE - review & set
+
+  - Notes/(FDC) NOTAM/ATIS
+  - Circling Plan & "NA"s
 
 Descent
-=======
-- Mixture - richen slowly
-- Throttle - as required
+========
+- Altimeters - final check
+- :mixture:`Mixture` - richen slowly
+- :throttle:`Throttle` - as required
 - Flow Check
+
+.. raw:: latex
+
+   \tcbset{colframe=gruvboxorange!80,colback=gruvboxorange!80}
 
 Pre-Landing
 ===========
 - ATIS/Rwys & Patterns
 - "CCGUMPSF"
 
-  - G: Fuel - on/both
-  - M: Mixture - rich
-  - S: Seat Belts - secure
-  - F: Flaps - as required
+  - :imp:`G` Fuel - on/both
+  - :imp:`M` :mixture:`Mixture` - rich
+  - :imp:`S` Seat Belts - secure
+  - :imp:`F` Flaps - as required
 - Trim - as required
 - Ldg. Light - on
 - Approach - 80-65 kts
 
-Post-Landing
-============
-- Throttle - 1000 RPM
-- Mixture - lean
-- Flaps - up
-- Pitot Heat - off
-- Trim - takeoff
-- Lights - as required
-- Clearance - obtain
+.. raw:: latex
 
-Shutdown
-========
-- ELT - check (121.5)
-- Avionics - off
-- Lights - off
-
-  - Beacon - on
-- Throttle - 1000 RPM
-- Mags. - off then both
-- Mixture - idle cutoff
-- Mags. - key out
-- Master - off
-- Tach Time - note
-- Stby. Battery - off
-
-Post-Flight
-===========
-- ADSB Handheld - off
-- Tiedowns/Chocks
-- Pitot Cover
-- Fuel - switch to L/R
-- Gust Lock
-- Close Flight Plan
-- Hobbs Time - note
-- Check Under Seats
-- Cabin / Baggage - lock
-- Post-Flight Walkaround
+   \tcbset{colframe=gruvboxred,colback=gruvboxred}
 
 Engine Failure
 ==============
-- Short Flow
+- :imp:`Glide and Trim`
 
-  - Fuel - on/both
-  - Mixture - full/check
-  - Electrical Pump - on
-  - Alternate Air - on
-  - Mags. - check all
-- :red:`Glide and Trim`
-
-  - :red:`Speed: 68 kts`
-  - :red:`Ratio: 9, 1.48nm/1000ft`
+  - Airspeed - :imp:`68 KIAS`
 - Wind and Landing Site
-- Longer Flow
+- :imp:`Restart`
 
-  - Engine Indicators
-  - Short Flow Again
+  1. Fuel Shutoff/Selector - on/both
+  2. :pump:`Fuel Pump` - on
+  3. :mixture:`Mixture` - rich
+  4. Mags. - both
+  5. If Prop Stopped
 
-- :red:`No Restart`
+     - Mags. - start
+     - :throttle:`Throttle` - advance slowly
+     - :mixture:`Mixture` - lean as required
+  6. :pump:`Fuel Pump` - off (on if FFLOW zero)
 
-  - Fuel - off
-  - Mixture - idle cut-off
-  - Prop/Throttle - off
-  - Mags. - off
-  - Master - off
-  - Belt and Seat - check
-  - Unlatch Door
-  - Brace
+- :imp:`Engine-off Landing`
 
-- Approach - 80/70/65 kts
+  - Seat Backs/Belts - upright/secure
+  - Airspeed (up/10°-full) - 70/65 KIAS
+  - :mixture:`Mixture` - idle cutoff
+  - Fuel Shutoff/Mags. - off
+  - Flaps - as req. (full rec.)
+  - Stby. Battery - off
+  - Master - off (landing assured)
+  - Doors - unlatch before T/D
+  - Touchdown/Brakes - tail low/heavy

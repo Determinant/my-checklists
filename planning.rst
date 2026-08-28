@@ -1,5 +1,5 @@
-Flight Planning Flow (Ted Yin v1.2)
------------------------------------
+Flight Planning (Ted Yin v1.2)
+------------------------------
 
 .. role:: red
    :class: red
@@ -83,8 +83,9 @@ Before Go
 =========
 
 - ForeFlight (or Leidos) Briefing
+
+  - IFR: File the ICAO Flight Plan
 - "PAVE" & "IMSAFE" & Personal Minimums
-- IFR: File the ICAO Flight Plan
 - Wallet
 
   - Driver's License
@@ -104,7 +105,7 @@ Personal Minimums
    \setlength{\tabcolsep}{0pt}
    \noindent\begin{tabular}{@{}p{.40\columnwidth}@{\hspace{.25em}}p{.27\columnwidth}@{\hspace{.25em}}p{.30\columnwidth}@{}}
    \hline
-   \textbf{Operation} & \textbf{Ceiling} & \textbf{Visibility} \\
+   Operation & Ceiling & Visibility \\
    \hline
    VFR day & 2,000 ft & 6 SM \\
    VFR night & 4,000 ft & 6 SM \\
@@ -124,14 +125,14 @@ Personal Minimums
 - Night not current
 
   - Local pattern first with VFR night min
-  - Or: night-current CFI/safety-pilot aboard
+  - or: night-current CFI/safety-pilot aboard
 - IFR Proficiency in 90 days:
 
   - >1hr actual/simulated
   - 3 approaches (1 partial-panel)
   - hold & missed.
   - If lapsed: CFII/safety pilot before PIC IMC.
-  - Or: IPC every 6 months.
+  - or: IPC every 6 months.
 
 Resources
 =========
