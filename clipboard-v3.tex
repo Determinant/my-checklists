@@ -1,13 +1,6 @@
 \input{clipboard-v2.tex}
 
-\setmainfont[
-  SizeFeatures={Size=7.25},
-  BoldFont={OCR A Extended},
-  BoldFeatures={FakeBold},
-]{OCR A Extended}
-\setmonofont[SizeFeatures={Size=7.25}]{OCR A Extended}
-
-\AtBeginDocument{\fontsize{7.25pt}{9pt}\selectfont}
+\AtBeginDocument{\fontsize{6.5pt}{9pt}\selectfont\RaggedRight}
 
 \newlength{\clipboardtaghpad}
 \setlength{\clipboardtaghpad}{0.75pt}
@@ -16,26 +9,12 @@
   {\color{#2}%
    \begingroup
    \setlength{\fboxsep}{0pt}%
-   \fcolorbox{white}{#1}{%
-     \hspace{\clipboardtaghpad}%
-     \raisebox{0pt}[5.45pt][2pt]{#3}%
-     \hspace{\clipboardtaghpad}%
+   \raisebox{0pt}[5.85pt][2.4pt]{%
+     \fcolorbox{white}{#1}{%
+       \hspace{\clipboardtaghpad}%
+       \raisebox{0pt}[5.95pt][1.5pt]{#3}%
+       \hspace{\clipboardtaghpad}%
+     }%
    }%
    \endgroup}%
-}
-
-\newcommand{\taggedactionbaseline}[3]{%
-  {\color{#2}%
-   \begingroup
-   \setlength{\fboxsep}{0pt}%
-   \fcolorbox{white}{#1}{%
-     \hspace{\clipboardtaghpad}%
-     \raisebox{0pt}[5.45pt][2pt]{#3}%
-     \hspace{\clipboardtaghpad}%
-   }%
-   \endgroup}%
-}
-
-\renewcommand{\DUroleimportant}[1]{%
-  \taggedactionbaseline{gruvboxyellow2}{gruvboxfg}{#1}\hspace{0.4pt}\ignorespaces
 }

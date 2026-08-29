@@ -1,5 +1,5 @@
-C172S-G1000 (Ted v1.3)
--------------------------
+C172S-G1000
+-----------
 
 Ground Operations
 -----------------
@@ -229,7 +229,7 @@ Cruise
 Approach Briefing
 =================
 - Runway Length - check
-- :imp:`S` rc/:imp:`T` une/:imp:`I` d/:imp:`C` RS/AP chec\ :imp:`K`
+- :imp:`S`\ rc/:imp:`T`\ une/:imp:`I`\ d/:imp:`C`\ RS/AP chec\ :imp:`K`
 - Plan View & Profile
 
   - Plan for Each Leg

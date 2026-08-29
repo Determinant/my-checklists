@@ -12,10 +12,21 @@
 \usepackage[quiet]{fontspec}
 \usepackage{enumitem}
 \usepackage[explicit]{titlesec}
+\usepackage{ragged2e}
 
-\defaultfontfeatures{LetterSpace=-13}
-\setmainfont[SizeFeatures={Size=9}, BoldFont={OCR A Extended}, BoldFeatures={FakeBold},]{OCR A Extended}
-\setmonofont[SizeFeatures={Size=9}]{OCR A Extended}
+\defaultfontfeatures{Ligatures=TeX, Kerning=On, LetterSpace=1.5}
+\setmainfont[
+  Path=fonts/b612/,
+  ItalicFont=B612-Italic.ttf,
+  BoldFont=B612-Bold.ttf,
+  BoldItalicFont=B612-BoldItalic.ttf,
+]{B612-Regular.ttf}
+\setmonofont[
+  Path=fonts/b612/,
+  ItalicFont=B612-Italic.ttf,
+  BoldFont=B612-Bold.ttf,
+  BoldItalicFont=B612-BoldItalic.ttf,
+]{B612-Regular.ttf}
 
 \setlength{\columnsep}{0.5em}
 \setcounter{secnumdepth}{0}
@@ -28,7 +39,7 @@
 \let\tempfour\endenumerate%
 \renewenvironment{enumerate}{\tempthree\addtolength{\itemsep}{-1pt}}{\tempfour}
 \setlist{nolistsep}
-\setlist[itemize,1]{label={\raisebox{0.30ex}[0ex][0ex]{\smaller[3.25]$\blacktriangleright$}},align=parleft,left=0pt..0.65em}
+\setlist[itemize,1]{label={\raisebox{0.30ex}[0ex][0ex]{\fontsize{5pt}{5pt}\selectfont$\blacktriangleright$}},align=parleft,left=0pt..0.80em}
 \setlist[itemize,2]{label=\textbullet,leftmargin=0ex,left=-2pt..0.5em}
 \setlist[itemize,3]{label=$\cdot$, left=-5pt..0ex}
 \setlist[enumerate,1]{left=-1pt..0.95em}
@@ -54,8 +65,8 @@
     colback=gruvboxgreen!80,
 }
 
-\titleformat{\subsection}{\normalfont\centering}{}{1em}{\vspace{-0.8ex}\tcbox[enhanced,arc=0.2em]{\parbox{\dimexpr\columnwidth-0.5em}{\vskip-0.5ex\centering\strut\color{white}#1\vskip-.5ex}}\vspace{0.1ex}}%{}
-\titleformat{\section}{\normalfont\color{gruvboxfg}}{}{1em}{#1}
+\titleformat{\subsection}{\normalfont\centering}{}{1em}{\vspace{-0.8ex}\tcbox[enhanced,arc=0.2em]{\parbox{\dimexpr\columnwidth-0.55em}{\vskip-0.5ex\centering\strut\color{white}\raisebox{-0.25pt}{#1}\vskip-.5ex}}\vspace{0.1ex}}%{}
+\titleformat{\section}{\normalfont\bfseries\color{gruvboxfg}}{}{1em}{#1}
 \newcommand{\taggedaction}[3]{{\color{#2}\fcolorbox{white}{#1}{\raisebox{0ex}[1ex][-1ex]{#3}}}}
 \newcommand{\DUrolered}[1]{{\color{red}#1}}
 \newcommand{\DUrolepurple}[1]{{\color{gruvboxpurple}#1}}
@@ -68,12 +79,21 @@
 
 \newcommand{\DUroleeverysymbol}[1]{{$\bm{\curvearrowright}$#1}}
 
+\providecommand{\ChecklistMarginStamp}{}
+\InputIfFileExists{checklist-build.tex}{}{}
 \newcommand\myPunchHole{%
     \begin{tikzpicture}[remember picture,overlay]
         \draw (current page.west) node[circle, minimum size=5mm, draw, xshift = 3mm, yshift = 25mm]{};
         \draw (current page.west) node[circle, minimum size=5mm, draw, xshift = 3mm, yshift = 75mm]{};
         \draw (current page.west) node[circle, minimum size=5mm, draw, xshift = 3mm, yshift = -25mm]{};
         \draw (current page.west) node[circle, minimum size=5mm, draw, xshift = 3mm, yshift = -75mm]{};
+        \node[
+            anchor=center,
+            rotate=90,
+            inner sep=0pt,
+            font=\fontsize{5pt}{5pt}\selectfont,
+            text=gruvboxfg
+        ] at ([xshift=3mm,yshift=50mm]current page.west) {\ChecklistMarginStamp};
     \end{tikzpicture}%
 }
 

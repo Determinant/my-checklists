@@ -1,5 +1,5 @@
-Flight Planning (Ted Yin v1.2)
-------------------------------
+Flight Planning
+---------------
 
 .. role:: red
    :class: red
@@ -10,15 +10,15 @@ Flight Planning (Ted Yin v1.2)
 Airports
 ========
 
-- :imp:`N` OTAMs (D and FDC)
-- :imp:`W` eather
-- :imp:`K` nown ATC Delays
-- :imp:`R` wy Info (Traffic Patterns)
+- :imp:`N`\ OTAMs (D and FDC)
+- :imp:`W`\ eather
+- :imp:`K`\ nown ATC Delays
+- :imp:`R`\ wy Info (Traffic Patterns)
 
   - Chart Supplement
   - Taxiway Structure
   - Parking, TSA zone
-- :imp:`A` lternates (IFR)
+- :imp:`A`\ lternates (IFR)
 - Departure Planning
 
   - VFR: Terrain/Obstructions
@@ -34,11 +34,11 @@ Airports
 Aircraft
 ========
 
-- :imp:`F` uel & Oil
+- :imp:`F`\ uel & Oil
 
   - Dest.-Alternate-Reserve
   - Delay/Holding
-- :imp:`T` akeoff/Landing Performance
+- :imp:`T`\ akeoff/Landing Performance
 
   - Density Altitude
   - Distance to clear obstacles
@@ -148,4 +148,3 @@ Resources
 - Charts/FAR/AIM https://charts.tedyin.com/
 - DA40 Computer https://da40.tedyin.com/
 - Navlog https://navlog.tedyin.com/
-

@@ -1,2 +1,6 @@
 *.aux
 *.log
+/all.pdf
+/c172s-print.pdf
+/da40-print.pdf
+/planning.tex

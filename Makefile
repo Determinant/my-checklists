@@ -1,5 +1,5 @@
-.PHONY: all clean
-.INTERMEDIATE: %-print.tex
+.PHONY: all clean FORCE
+.INTERMEDIATE: %-print.tex checklist-build.tex planning.tex
 
 #.PRECIOUS: da40.tex
 
@@ -10,26 +10,36 @@ clean:
 xwind.tex:
 
 RST2LATEX_STYLE = ./clipboard-v3.tex
+CHECKLIST_FONTS = fonts/b612/B612-Regular.ttf fonts/b612/B612-Italic.ttf \
+	fonts/b612/B612-Bold.ttf fonts/b612/B612-BoldItalic.ttf
+CHECKLIST_AUTHOR := Ted Yin
+BUILD_DATE := $(shell LC_ALL=C date '+%d %b %Y' | tr '[:lower:]' '[:upper:]')
+LATEX_FLAGS = -interaction=nonstopmode -halt-on-error
 
-%.tex: %.rst ./clipboard-v3.tex
+FORCE:
+
+checklist-build.tex: Makefile FORCE
+	printf '%s\n' '\renewcommand{\ChecklistMarginStamp}{($(CHECKLIST_AUTHOR) $(BUILD_DATE))}' > $@
+
+%.tex: %.rst ./clipboard-v3.tex Makefile FORCE
 	rst2latex --no-doc-title --documentclass article --documentoptions 10pt --stylesheet=$(RST2LATEX_STYLE) $< > $@
 	sed -i '/^\\begin{document}.*/a \\\\begin{multicols*}{3}' $@
 	sed -i '/^\\end{document}.*/i \\\\end{multicols*}' $@
 	sed -i ':a;/\\item/s/\(.*\) - \(.*\)/\1{}\\mydotfill{}\2/g;ta' $@
 
-planning.tex: planning.rst ./clipboard-v3.tex
+planning.tex: planning.rst ./clipboard-v3.tex Makefile FORCE
 	rst2latex --no-doc-title --documentclass article --documentoptions 10pt --stylesheet=$(RST2LATEX_STYLE) $< > $@
 	sed -i '/^\\begin{document}.*/a \\\\begin{multicols*}{2}' $@
 	sed -i '/^\\end{document}.*/i \\\\end{multicols*}' $@
 
 %-print.pdf: %-print.tex
-	pdflatex $<
-	pdflatex $<
+	pdflatex $(LATEX_FLAGS) $<
+	pdflatex $(LATEX_FLAGS) $<
 
-%.pdf: %.tex ./clipboard-v2.tex ./clipboard-v3.tex
-	lualatex $<
-	lualatex $<
-	lualatex $<
+%.pdf: %.tex ./clipboard-v2.tex ./clipboard-v3.tex checklist-build.tex $(CHECKLIST_FONTS)
+	lualatex $(LATEX_FLAGS) $<
+	lualatex $(LATEX_FLAGS) $<
+	lualatex $(LATEX_FLAGS) $<
 
 %-print.tex: %.pdf Makefile
 	@pages=$$(pdftk $< dump_data | awk '/^NumberOfPages:/ {print $$2}'); \

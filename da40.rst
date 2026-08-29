@@ -1,5 +1,5 @@
-DA40-180 (Ted Yin v1.3)
------------------------
+DA40-180
+--------
 
 Ground Operations
 -----------------
@@ -257,9 +257,9 @@ Airspeeds (KIAS)
 
 - :red:`Va` - MÄM 40-227
 
-  - yes - 111 @ 2646-2284
-  - no - 108 @ 2535-2161
-  - o/w - 94 @ <2284/2161
+  - yes - 111 at 2646-2284
+  - no - 108 at 2535-2161
+  - o/w - 94 at <2284/2161
 
 - Bank: 30/45/60° - >=58/68/83
 
@@ -319,7 +319,7 @@ Cruise
 Approach Briefing
 =================
 - Runway Length - check
-- :imp:`S` rc/:imp:`T` une/:imp:`I` d/:imp:`C` RS/AP chec\ :imp:`K`
+- :imp:`S`\ rc/:imp:`T`\ une/:imp:`I`\ d/:imp:`C`\ RS/AP chec\ :imp:`K`
 - Plan View & Profile
 
   - Plan for Each Leg
@@ -335,7 +335,7 @@ Approach Briefing
 
 Descent
 =======
-- Altimeters - final check
+- COM/Altimeters - final check
 - :mixture:`Mixture` - slowly for altitude
 - :throttle:`Throttle` - as required
 - :prop:`Prop` - 1800-2400 RPM
