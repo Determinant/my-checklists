@@ -318,20 +318,21 @@ Cruise
 
 Approach Briefing
 =================
-- Runway Length - check
-- :imp:`S`\ rc/:imp:`T`\ une/:imp:`I`\ d/:imp:`C`\ RS/AP chec\ :imp:`K`
+- Approach Type & How to Land
+
+  - Notes & (FDC) NOTAM
+  - Circling?, "NA"s, TDZE, Rwy Len.
+  - ATIS & COM - dial & listen
+  - Minimums - review & set
+
 - Plan View & Profile
 
-  - Plan for Each Leg
+  - How to Fly Each Leg (5Ts)
 
-    - Ident. Fixes
-    - PT/Offset/Slope/Short & 5Ts
-  - MAP/Init. Alt/Turn/Final Alt./Holding Entry
-
-- Minimums & TDZE - review & set
-
-  - Notes/(FDC) NOTAM/ATIS
-  - Circling Plan & "NA"s
+    - Ident. Fixes and Alt.
+    - PT/Offset/Steep Descent
+  - MAP/Init. Alt./Turn/Final Alt./Holding Entry
+- :imp:`S`\ rc/:imp:`T`\ une/:imp:`I`\ d/:imp:`C`\ RS/AP chec\ :imp:`K`
 
 Descent
 =======

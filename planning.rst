@@ -84,7 +84,7 @@ Before Go
 
 - ForeFlight (or Leidos) Briefing
 
-  - IFR: File the ICAO Flight Plan
+  - File the ICAO Flight Plan (IFR)
 - "PAVE" & "IMSAFE" & Personal Minimums
 - Wallet
 
@@ -137,14 +137,15 @@ Personal Minimums
 Resources
 =========
 
-- AWC/GFA https://aviationweather.gov/
-- Windy https://www.windy.com/
-- Leidos https://www.1800wxbrief.com/Website/weatherGraphics
-- Satellite https://weather.cod.edu/satrad/
+- AWC/GFA: https://aviationweather.gov/
+- WPC: https://www.wpc.ncep.noaa.gov/
+- Windy: https://www.windy.com/
+- Leidos: https://www.1800wxbrief.com/Website/weatherGraphics
+- Satellite: https://weather.cod.edu/satrad/
 - Cameras
 
   - https://weathercams.faa.gov/
   - https://ops.alertcalifornia.org/cameras
-- Charts/FAR/AIM https://charts.tedyin.com/
-- DA40 Computer https://da40.tedyin.com/
-- Navlog https://navlog.tedyin.com/
+- Charts/FAR/AIM: https://charts.tedyin.com/
+- DA40 Computer: https://da40.tedyin.com/
+- Navlog: https://navlog.tedyin.com/
