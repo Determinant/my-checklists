@@ -236,6 +236,34 @@ Flooded Engine
 - Finish up normal start
 
 .. raw:: latex
+
+   \tcbset{colframe=gruvboxred,colback=gruvboxred}
+
+Ground Fire
+===========
+- Engine Fire
+
+  - Fuel Selector - off
+  - Cabin Heat - off
+  - Brakes - stop
+  - Once stopped:
+
+    - :throttle:`Throttle` - full
+    - Master - off
+- Electrical Fire
+
+  - Master - off
+  - If engine running:
+
+    - :throttle:`Throttle` - idle
+    - :mixture:`Mixture` - idle cutoff
+- Engine stopped (both):
+
+  - Mags. - off
+  - Canopy - open
+  - Evacuate immediately
+
+.. raw:: latex
     
    \tcbset{colframe=gruvboxpurple!80,colback=gruvboxpurple!80}
 
@@ -243,25 +271,31 @@ Airspeeds (KIAS)
 ================
 
 - :red:`Vr` - 59
-- :red:`Vs0` - 49, :red:`Vs1` - 52
-- Mass - 2646/2535/2205/1874
+- lb - 2646/2535/2205/1874
 
-  - :red:`Vg` - 76/73/68/60
-  - :red:`Vy(Up)` - 76/73/68/60
-  - :red:`Climb(T/O)` - 67/66/60/54
-  - Approach
-  
-    - Up - 76/73/68/60
+  - :red:`Vg/Cr. climb (UP)` - 76/73/68/60
+  - :red:`Vy (T/O)` - 67/66/60/54
+  - Approach (engine off)
+
+    - UP - 76/73/68/60
     - T/O - 74/72/66/59
-    - LDG - 73/71/63/58
+    - LDG (also normal) - 73/71/63/58
 
 - :red:`Va` - MÄM 40-227
 
-  - yes - 111 at 2646-2284
-  - no - 108 at 2535-2161
-  - o/w - 94 at <2284/2161
+  - yes: >2284 to 2646 - 111
+  - yes: 1720-2284 - 94
+  - no: >2161 to 2535 - 108
+  - no: 1720-2161 - 94
 
-- Bank: 30/45/60° - >=58/68/83
+- Stalls (0°): :red:`Vs0/Vs1`
+
+  - 2646 lb - 52/53
+  - 2535 lb - 49/52
+- Stall UP (2646 lb)
+
+  - Bank 30/45/60° - 58/68/83
+- 2646 lb: MÄM 40-227 only
 
 .. raw:: latex
 
@@ -278,7 +312,7 @@ In-Flight Operations
 Climb
 =====
 - Flaps - T/O
-- T/O: Vx - 67 KIAS
+- T/O: Vy - 67-54 KIAS
 - :mixture:`Mixture` - rich
 
   - >5000 hold const. EGT
@@ -316,8 +350,8 @@ Cruise
 - CHT - 150-400°F
 - Oil - 165-220°F
 
-Approach Briefing
-=================
+Approach Brief
+==============
 - Approach Type & How to Land
 
   - Notes & (FDC) NOTAM
@@ -464,17 +498,24 @@ Engine Failure
 
   - Fuel Selector - off
   - :mixture:`Mixture` - idle cutoff
+  - Flaps - LDG (field assured)
   - Mags. - off
   - Master - off
   - Belt and Seat - check
-  - Flaps - LDG (when able)
-  - Unlatch Door?/Brace
+  - Brace
+
+Smoke/Fire
+==========
+- Prepare to land without delay
+- Fire not visibly out, smoke or not:
+
+  - Land immediately - nearest
 
 Engine Fire
 ===========
 - Cabin Heat - off
 - Emergency Descent
-- Landing is ensured
+- When field assured:
 
   - Fuel Selector - off
   - :throttle:`Throttle` - full
@@ -491,3 +532,58 @@ Electrical Fire
 - Emergency Windows - open
 - Canopy - partially
 - Land ASAP
+
+Takeoff Fire
+============
+- :imp:`Can abort`:
+
+  - :throttle:`Throttle` - idle
+  - Cabin Heat - off
+  - Brakes - stop
+  - Ground Fire
+- :imp:`Cannot abort`:
+
+  - Cabin Heat - off
+  - Short circuit and land if able
+  - Engine problem + low: land ahead, no turnback
+  - Airspeed - 74-59 KIAS
+  - When field assured:
+
+    - Fuel Selector/:pump:`Pump` - off
+    - Cabin Heat/Master - off
+    - Emergency Windows - open as required
+  - Engine-off Landing (flaps fixed)
+  - Allow longer landing distance
+
+Total Electrical Failure
+========================
+- Circuit Brkrs. - check/pull/reset
+- If still failed:
+
+  - Emergency Switch - on
+  - Flood Light - as required
+  - Power - set by levers/noise
+  - Flaps - fixed
+  - Land - nearest suitable
+
+Overvoltage (>32V)
+==================
+- Essential Bus - on
+- Master (Alt.) - off
+- Master (Battery) - :imp:`on`
+- Nonessential Equip. - off
+- Land - nearest suitable
+
+Low Oil Pressure
+================
+- :imp:`No warning, temps normal`
+
+  - Pressure/Temps - monitor
+- :imp:`Warning or temps rising`
+
+  - :throttle:`Throttle` - min. required
+  - Land ASAP; expect engine failure
+- :imp:`Near zero + vibration/oil loss`
+
+  - Engine - shut off now
+  - Engine-off Landing
